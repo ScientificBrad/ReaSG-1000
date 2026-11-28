@@ -1,6 +1,6 @@
-﻿<div align="center">
+<div align="center">
 
-# ReaSG
+# ReaSG-1000
 
 ### Sega SG-1000 Emulator for Windows
 
@@ -8,7 +8,7 @@ Play original Japanese NTSC Sega SG-1000 cartridges on Windows. Built in C# with
 
 **Windows x64 | Version 1.0.0 | BJ Studios**
 
-[**Download EXE**](https://github.com/ScientificBrad/ReaSG/releases/latest/download/Sega.SG-1000.exe) · [**Portable ZIP**](https://github.com/ScientificBrad/ReaSG/releases/latest/download/ReaSG-v1.0.0-win-x64.zip) · [**All releases**](https://github.com/ScientificBrad/ReaSG/releases)
+[**Download EXE**](https://github.com/ScientificBrad/ReaSG-1000/releases/latest/download/Sega.SG-1000.exe) · [**Portable ZIP**](https://github.com/ScientificBrad/ReaSG-1000/releases/latest/download/ReaSG-v1.0.0-win-x64.zip) · [**All releases**](https://github.com/ScientificBrad/ReaSG-1000/releases)
 
 ![Super Uwol running in the emulator](docs/assets/super-uwol.png)
 
