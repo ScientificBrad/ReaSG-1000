@@ -1,0 +1,9 @@
+artifacts/
+Sega SG-1000.exe
+*.sg
+*.bin
+.vs/roms/
+*.zip
+*.7z
+*.rom
+*.exe

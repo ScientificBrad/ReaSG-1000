@@ -1,0 +1,31 @@
+namespace Sega.SG1000.Core.Memory;
+
+internal static class CartridgeHardware
+{
+    // Special board identifiers from the MAME SG-1000 software list.
+    internal static readonly IReadOnlyDictionary<string, string> Unsupported = new Dictionary<string, string>
+    {
+        ["0C1957A5FAAE5254C69F3331E79D87499DD7CF48"] = "dahjee_typeb",
+        ["0CA3B740B28266A2A606127ED8967C684B67CB44"] = "dahjee_typea",
+        ["12296F2BB57D80D1774749D3002A039E0940C6FA"] = "terebi",
+        ["21770691191B62BAFEC9099BBE0F9942F5480F83"] = "dahjee_typea",
+        ["242C29989149B94FF27D59A94F067D0F1C84B4A7"] = "othello",
+        ["2681786BFFCCF58B59410C331865D30A4D027087"] = "castle",
+        ["2755F74019DC94559FD0C2248E2ECB7F48879B90"] = "dahjee_typeb",
+        ["44FB2DCA3774F859F0AE0AD4D809A67F760CF9AE"] = "dahjee_typea",
+        ["455838571DD8287D491431E03269B0CCD292C8B8"] = "dahjee_typea",
+        ["4A95B98E127FB0C6428D6DEBCFC92152069AC531"] = "dahjee_typea",
+        ["4F1A139974E3DB27AF5973BC9572ED68ACD6EA68"] = "dahjee_typea",
+        ["5A81D5103487695CABD811AABD9E71F48B9E7996"] = "dahjee_typeb",
+        ["902DBB122BF0EFC76604A876C3FAE51C074BDC6A"] = "dahjee_typea",
+        ["922D23895C12707B2FC382EA5CB769C5CB9B5755"] = "dahjee_typea",
+        ["A8C30043C145E63F79A3265DDE167529F0E08D49"] = "dahjee_typea",
+        ["BABDB6B109B20E81C28CD892C2042723E9CBFF49"] = "dahjee_typea",
+        ["C1984257809EC5BCE80A65D22B9B32561E04922C"] = "dahjee_typea",
+        ["C81C783FB806B3626ECE75BF4456038A8A9E7075"] = "level3",
+        ["D0CD594DDB321F707DDBA8A044FA3E9B906E720A"] = "othello",
+        ["D1D56BCD996DF94458F5901DC537A5E30021256B"] = "dahjee_typeb",
+        ["F1E1E7E9687CF4F9F498779A44134C2D70BB8D4B"] = "level3",
+        ["FD24B501046CF811B04386129BE0362A1EABF6B3"] = "dahjee_typeb",
+    };
+}
